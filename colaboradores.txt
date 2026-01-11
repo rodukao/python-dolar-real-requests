@@ -1,0 +1,3 @@
+Danny,Professora,10000
+Rodrigo,Webdesigner,5000
+João,Estudante,0
